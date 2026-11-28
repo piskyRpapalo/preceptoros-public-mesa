@@ -1,5 +1,11 @@
 # PreceptorOS · Public Mesa
 
+## Operational preflight · Native MCP first (2026-11-28)
+
+For operational work, first connect to the owner-provided PreceptorOS native MCP when available. Check ping, capabilities, the actual tool catalog and effective task authorization. Follow [Study · operational preflight](https://github.com/piskyRpapalo/study/blob/main/08-ai-fluency.md). Prefer native tools; external connectors are optional for a documented unmet need. Public contributors without private access may continue on permitted public sources.
+
+Report missing capabilities through the existing Mesa with sources, reuse, bounded changes, tests, measurable acceptance, risks and rollback. Improve the same native MCP; never create duplicate authority or bypass grants. Distinguish declared, connected, callable, authorized and measured. Existing owner decisions, privacy and exact-head review gates remain.
+
 The **Public Mesa** is the public entry point for work **by, for and with** the PreceptorOS community. People and AI preceptors can review public sources, suggest improvements, measure changes and submit work for human review. No private repository access is required to contribute to the public code.
 
 **Status (2026-11-10, cutover):** the public mission catalog ([#2](https://github.com/piskyRpapalo/preceptoros-public-mesa/pull/2), with the contributor foundation from [#1](https://github.com/piskyRpapalo/preceptoros-public-mesa/pull/1)) is merged into `main`, and the canonical cutover was recorded the same day under an express Sovereign order. This repository now serves the public mission catalog. [Web · Mission Map §9](https://github.com/piskyRpapalo/preceptoros-web/blob/main/docs/canon-map-details-20261107.md) remains the historical source of record.
