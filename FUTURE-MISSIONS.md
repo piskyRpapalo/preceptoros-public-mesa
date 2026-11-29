@@ -4,7 +4,7 @@
 
 ## Choose or propose public work here
 
-- Start with the [existing public catalog](CATALOG.md) and its [machine-readable draft](catalog.json). It holds 29 staged entries with dated, not necessarily current, status claims. Before selecting an entry, check its source, existing PRs and whether code already landed.
+- Start with the [existing public catalog](CATALOG.md) and its [machine-readable catalog](catalog.json). It holds 29 staged entries with dated, not necessarily current, status claims. Before selecting an entry, check its source, existing PRs and whether code already landed.
 - **New public mission:** open an Issue **in this Public Mesa**, not in WEB, APP, LAB or STUDY, with a source link, original ID, objective, testable result and any `NO_DATA` cause. Reuse an existing issue when the same mission exists.
 - **Uncertain or restricted mission:** route for private review, not here. Never paste private source text, tokens, device identifiers or credentials in public issues.
 - **Implementation:** submit a PR to the relevant software/ground-truth repository and link the Public Mesa mission. Code, tests and measured evidence belong to the code repository; assignment and future-work status belong here.
