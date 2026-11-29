@@ -58,9 +58,15 @@ PATH:    <file or URL you inspected>
 
 | State | Meaning |
 |---|---|
-| **Open** | Available. No PR submitted. |
-| **In progress** | A PR is open. Contact the submitter before starting the same mission. |
-| **Closed** | The Sovereign signed and merged the deliverable. |
+| **Open** | OPEN in the intake contract; available only after checking current claims and PRs. |
+| **In progress** | TAKEN; an active claim or open PR needs coordination before duplicate work. |
+| **Verified** | VERIFIED; dated evidence reviewed, not necessarily a merged deliverable or live operation. |
+| **Closed** | DONE only when the Sovereign signed and merged the deliverable. |
+| **Revalidate** | Historical catalog label; evidence freshness needs review, not automatic availability. |
+| **NO_DATA** | Evidence absent or incomplete; retain the cause, never infer completion. |
+| **Private** | Restricted; do not start from the public catalog. |
+
+PROPOSED is an intake proposal, not an assignment. These mappings clarify existing labels; the canonical intake states are defined in [FUTURE-MISSIONS.md](FUTURE-MISSIONS.md). Do not change legacy machine values without a versioned schema migration.
 
 ## Common mistakes
 
