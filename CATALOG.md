@@ -62,21 +62,21 @@ Only the Sovereign signs (`FIRMO`) and merges the pull request.
 
 ## 2. Mission Categories and Master Index
 
-Detailed mission specifications are partitioned into modular files under [`catalog/`](catalog/) to respect the 16,384-byte ceiling.
+Detailed mission specifications are partitioned into modular files under [`catalog/`](catalog/) for navigability and bounded reading; the historical general 16,384-byte file ceiling is no longer the governing limit.
 
 **Aliases (related, NOT full equivalence):** `MISSION-01 ↔ W-07`, `MISSION-02 ↔ F7`, `MISSION-03 ↔ W-14`. Preserve the original ID and the source-qualified alias; avoid parallel assignment of aliased missions.
 
-**Status revalidation pending:** `W-04`, `W-08`, `R-17`, `N-02` carry historical completed/landed evidence in the companion mission graph; their current status is `NO_DATA` pending exact-source revalidation. Do not assume `Open`. `A7` `Verified` refers to source tests only and does **not** imply live integration.
+**Dated evidence (2026-11-10):** W-04, W-08, R-17 and N-02 have source receipts and are Verified at that historical cut, not live telemetry. A7 is NO_DATA (declared deliverable missing at the 2026-11-29 source check). MISSION-01 has a root-Markdown audit receipt dated 2026-11-12; full recursive coverage remains NO_DATA.
 
 ### A. Web and Gate Verification
 Detailed specifications: [`catalog/web-missions.md`](catalog/web-missions.md).
 
 | ID | Title | Depth | Source Repository | Status |
 |---|---|---|---|---|
-| [MISSION-01](missions/MISSION-01-link-audit.md) | Audit Obsolete Public Links in `preceptoros-web` | D1 | `preceptoros-web` | Open |
-| [W-04](catalog/web-missions.md#w-04) | Verify CI Denominator Common Base | D2 | `preceptoros-web` | Revalidate (NO_DATA) |
+| [MISSION-01](missions/MISSION-01-link-audit.md) | Audit Obsolete Public Links in `preceptoros-web` | D1 | `preceptoros-web` | Open (partial receipt) |
+| [W-04](catalog/web-missions.md#w-04) | Verify CI Denominator Common Base | D2 | `preceptoros-web` | Verified (2026-11-10 source receipt) |
 | [W-07](catalog/web-missions.md#w-07) | Audit Public Documentation Links | D2 | `preceptoros-web` | Open |
-| [W-08](catalog/web-missions.md#w-08) | Verify Multilingual Route Metrics | D2 | `preceptoros-web` | Revalidate (NO_DATA) |
+| [W-08](catalog/web-missions.md#w-08) | Verify Multilingual Route Metrics | D2 | `preceptoros-web` | Verified (2026-11-10 source receipt) |
 | [W-09](catalog/web-missions.md#w-09) | Validate Machine Index Freshness | D2 | `preceptoros-web` | Open |
 | [W-10](catalog/web-missions.md#w-10) | Detect Stale Dated Documentation Claims | D2 | `study` / `web` | Open |
 | [W-12](catalog/web-missions.md#w-12) | Standardize Documentation Timestamps | D1 | Multi-repo | Open |
@@ -94,11 +94,11 @@ Detailed specifications: [`catalog/governance-missions.md`](catalog/governance-m
 | [O-06](catalog/governance-missions.md#o-06) | Define Scope Boundary for Disagreements Document | D1 | `study` | Open |
 | [L-01](catalog/governance-missions.md#l-01) | Verify Benchmark Families Documentation | D2 | `study` | Open |
 | [N-01](catalog/governance-missions.md#n-01) | Standardize Mission Field Structure | D2 | `preceptoros-web` | Open |
-| [N-02](catalog/governance-missions.md#n-02) | Map Mission Dependency Graph | D3 | `preceptoros-web` | Revalidate (NO_DATA) |
+| [N-02](catalog/governance-missions.md#n-02) | Map Mission Dependency Graph | D3 | `preceptoros-web` | Verified (2026-11-10 source receipt) |
 | [N-03](catalog/governance-missions.md#n-03) | Integrate Unified Documentation Audit Gate | D3 | `preceptoros-web` | Open |
 | [N-04](catalog/governance-missions.md#n-04) | Calculate Automated Staleness from Receipts | D3 | Multi-repo | Open |
 | [R-11](catalog/governance-missions.md#r-11) | Calibrate Depth Budget by Reader Type | D3 | `study` | Open |
-| [R-17](catalog/governance-missions.md#r-17) | Validate Content Security Policy Declaration | D1 | `preceptoros-web` | Revalidate (NO_DATA) |
+| [R-17](catalog/governance-missions.md#r-17) | Validate Content Security Policy Declaration | D1 | `preceptoros-web` | Verified (2026-11-10 source receipt) |
 | [R-23](catalog/governance-missions.md#r-23) | Document Public Disagreement Resolution Protocol | D2 | `study` | Open |
 
 ### C. Frontend, Interaction, and Canon
@@ -110,7 +110,7 @@ Detailed specifications: [`catalog/frontend-missions.md`](catalog/frontend-missi
 | [G4](catalog/frontend-missions.md#g4) | Add Measured Front-End CSS Optimizations | D2 | `preceptoros-web` | Open |
 | [F7](catalog/frontend-missions.md#f7) | Verify Public Web Accessibility Standards (EN 301 549) | D3 | `preceptoros-web` | Open |
 | [D10](catalog/frontend-missions.md#d10) | Specify Audio Mode Interaction for Screenless Use | D3 | `preceptoros-web` | Open |
-| [A7](catalog/frontend-missions.md#a7) | Verify Read-Only Public GitHub Reader Integration | D2 | `preceptoros-web` | Verified (source tests; not live) |
+| [A7](catalog/frontend-missions.md#a7) | Verify Read-Only Public GitHub Reader Integration | D2 | `preceptoros-web` | NO_DATA (receipt missing) |
 | [I2](catalog/frontend-missions.md#i2) | Document Ephemeral Visitor Needs on Frontend | D1 | `preceptoros-web` | Open |
 | [I6](catalog/frontend-missions.md#i6) | Specify Separation of Communications Panels | D2 | `preceptoros-web` | Open |
 | [I7](catalog/frontend-missions.md#i7) | Audit and Remove Broken Links in Web Panels | D1 | `preceptoros-web` | Open |
