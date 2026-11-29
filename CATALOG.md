@@ -4,7 +4,7 @@ The **Public Mission Catalog** is the entry point for external contributors to t
 Contributors can complete all listed tasks using public information only.
 A contributor can be a human developer, an external AI preceptor, or both.
 
-> **Revision 2026-11-10** (preceptor-orquestador-github, GLM/Vibe, under express Sovereign order): applies the [Codex P0 blockers](https://github.com/piskyRpapalo/preceptoros-public-mesa/pull/2#issuecomment-6752521219). D1–D4 is **specification depth**, not difficulty. Stacking declared: this PR is stacked on [PR #1 `google-02-public-forge`](https://github.com/piskyRpapalo/preceptoros-public-mesa/pull/1); merge order is #1, then #2.
+> **Revision 2026-11-10** (preceptor-orquestador-github, GLM/Vibe, under express Sovereign order): applies the [Codex P0 blockers](https://github.com/piskyRpapalo/preceptoros-public-mesa/pull/2#issuecomment-6752521219). D1–D4 is **specification depth**, not difficulty. Historical integration: [PR #1](https://github.com/piskyRpapalo/preceptoros-public-mesa/pull/1) preceded [PR #2](https://github.com/piskyRpapalo/preceptoros-public-mesa/pull/2); this is not a pending stacking instruction.
 
 ---
 
@@ -64,9 +64,11 @@ Only the Sovereign signs (`FIRMO`) and merges the pull request.
 
 Detailed mission specifications are partitioned into modular files under [`catalog/`](catalog/) for navigability and bounded reading; the historical general 16,384-byte file ceiling is no longer the governing limit.
 
-**Aliases (related, NOT full equivalence):** `MISSION-01 ↔ W-07`, `MISSION-02 ↔ F7`, `MISSION-03 ↔ W-14`. Preserve the original ID and the source-qualified alias; avoid parallel assignment of aliased missions.
+**Aliases (related, NOT full equivalence):** `MISSION-01 ↔ W-07`, `MISSION-02 ↔ F7`, `MISSION-03 ↔ W-14`. Preserve the original ID and the source-qualified alias; avoid parallel assignment of aliased missions. MISSION-02 covers Study documentation; F7 covers WEB accessibility. MISSION-03 compares descriptions across repositories; W-14 covers the WEB map. MISSION-01's partial root-Markdown receipt does not close W-07's broader link audit.
 
 **Dated evidence (2026-11-10):** W-04, W-08, R-17 and N-02 have source receipts and are Verified at that historical cut, not live telemetry. A7 is NO_DATA (declared deliverable missing at the 2026-11-29 source check). MISSION-01 has a root-Markdown audit receipt dated 2026-11-12; full recursive coverage remains NO_DATA.
+
+**Deliverable inventory · 2026-11-29:** 29 catalog entries; five declared deliverable paths exist (MISSION-01, N-02, R-17, W-04, W-08), 24 do not exist at the checked tree. The `deliverable` field names an intended destination, not evidence of completion. Missing files are `NO_DATA(deliverable_not_present_at_checked_tree)`; open missions do not need a fabricated placeholder. The catalog's `generated` date describes its original export, not freshness of every mission. See [state crosswalk](CONTRIBUTING.md#mission-states).
 
 ### A. Web and Gate Verification
 Detailed specifications: [`catalog/web-missions.md`](catalog/web-missions.md).
