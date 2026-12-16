@@ -1,3 +1,7 @@
+> **Colaboración y propuestas públicas · 16 dic 2026**
+>
+> Public Mesa es una puerta de colaboración, no la cola de trabajo del sistema local. Lee los estados y fechas de los encargos como referencias; para participar usa el flujo público documentado. La existencia de una ficha no garantiza ejecución ni acceso.
+
 # PreceptorOS · Public Mesa
 
 ## Operational preflight · Native MCP first (2026-11-28)
